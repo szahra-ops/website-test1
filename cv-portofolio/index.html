@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV | Salva Azahra</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #a70909;
+      --dark: #111;
+      --light: #f9f9f9;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--dark);
+    }
+
+    header {
+      background: linear-gradient(135deg, #a70909, #ff3b3b);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      animation: slideDown 1s ease;
+    }
+
+    header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 5px solid white;
+      margin-bottom: 15px;
+      animation: pop 1s ease;
+    }
+
+    header h1 {
+      font-size: 32px;
+      font-weight: 700;
+    }
+
+    header p {
+      opacity: 0.9;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      background: white;
+      padding: 15px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav button {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    nav button:hover {
+      transform: scale(1.1);
+      background: #ff3b3b;
+    }
+
+    section {
+      display: none;
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      animation: fadeUp 0.6s ease;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    section h2 {
+      color: var(--primary);
+      margin-bottom: 15px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .card {
+      background: #fff3f3;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #777;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes pop {
+      0% { transform: scale(0); }
+      100% { transform: scale(1); }
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="foto.jpg" alt="Foto Profil">
+    <h1>Salva Azahra</h1>
+    <p>Siswi SMK Negeri 5 Kota Bekasi</p>
+  </header>
+
+  <nav>
+    <button onclick="showSection('profil')">Profil</button>
+    <button onclick="showSection('pendidikan')">Pendidikan</button>
+    <button onclick="showSection('pengalaman')">Pengalaman</button>
+    <button onclick="showSection('skill')">Kemampuan</button>
+    <button onclick="showSection('kontak')">Kontak</button>
+  </nav>
+
+  <section id="profil" class="active">
+    <h2>Profil</h2>
+    <p>Saya adalah siswi SMK jurusan Rekayasa Perangkat Lunak (RPL) yang memiliki minat di bidang teknologi informasi dan pengembangan aplikasi. Terbiasa belajar hal baru, mampu bekerja secara mandiri maupun dalam tim, serta siap melaksanakan Praktik Kerja Lapangan (PKL) dengan penuh tanggung jawab.</p>
+  </section>
+
+  <section id="pendidikan">
+    <h2>Pendidikan</h2>
+    <div class="card">
+      <strong>2021 - 2024</strong><br>SMP Negeri 38 Kota Bekasi
+    </div>
+    <div class="card">
+      <strong>2024 - Sekarang</strong><br>SMK Negeri 5 Kota Bekasi (RPL)
+    </div>
+  </section>
+
+  <section id="pengalaman">
+    <h2>Pengalaman</h2>
+    <ul>
+      <li>Membuat website sederhana dengan halaman dinamis</li>
+      <li>Merancang dan mengelola database MySQL</li>
+      <li>Mengikuti project kelompok pembuatan website</li>
+      <li>Mempresentasikan hasil project di kelas</li>
+    </ul>
+  </section>
+
+  <section id="skill">
+    <h2>Kemampuan</h2>
+    <ul>
+      <li>Desain Grafis</li>
+      <li>HTML, CSS, JavaScript Dasar</li>
+      <li>Database MySQL</li>
+      <li>Kerja Tim</li>
+    </ul>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <p><strong>📞</strong> 0858-8978-7482</p>
+    <p><strong>📧</strong> zsalva861@gmail.com</p>
+    <p><strong>📍</strong> Harapan Baru, Bekasi Utara, Kota Bekasi</p>
+  </section>
+
+  <footer>
+    © 2026 - Salva Azahra
+  </footer>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('section').forEach(sec => {
+        sec.classList.remove('active');
+      });
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
